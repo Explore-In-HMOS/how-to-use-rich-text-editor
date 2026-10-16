@@ -1,4 +1,4 @@
-> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
 # How To Use Rich Text Editor
 The Wearable-Optimized Round Screen Note Editor is a specialized version of the Quick Note Editor designed specifically for round-screen wearable devices. It features circular UI components, safe area padding to prevent content clipping, and scrollable layout optimized for small circular displays. The application maintains all rich text editing and drawing capabilities while ensuring a natural user experience on round screens.
